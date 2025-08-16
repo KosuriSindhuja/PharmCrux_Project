@@ -1,0 +1,382 @@
+2025-07-25 16:01:11,932 INFO Connecting to the PostgreSQL database...
+2025-07-25 16:01:11,969 INFO Connection successful.
+2025-07-25 16:01:11,970 INFO Cursor created. Executing query...
+2025-07-25 16:01:11,984 ERROR Error: Object of type datetime is not JSON serializable
+2025-07-26 12:15:55,085 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 12:15:55,129 - INFO - Connection successful.
+2025-07-26 12:15:55,129 - INFO - Cursor created. Executing query...
+2025-07-26 12:15:55,147 - ERROR - Error: name 'rows' is not defined
+2025-07-26 12:15:55,148 - INFO - Database connection terminated.
+2025-07-26 12:20:09,194 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 12:20:09,247 - INFO - Connection successful.
+2025-07-26 12:20:09,247 - INFO - Cursor created. Executing query...
+2025-07-26 12:20:09,259 - ERROR - Error: name 'rows' is not defined
+2025-07-26 12:20:09,260 - INFO - Database connection terminated.
+2025-07-26 12:42:22,457 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 12:42:22,501 - INFO - Connection successful.
+2025-07-26 12:42:22,501 - INFO - Cursor created. Executing query...
+2025-07-26 12:42:22,503 - ERROR - Error: name 'rows' is not defined
+2025-07-26 12:42:22,503 - INFO - Database connection terminated.
+2025-07-26 12:46:47,073 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 12:46:47,113 - INFO - Connection successful.
+2025-07-26 12:46:47,113 - INFO - Cursor created. Executing query...
+2025-07-26 12:46:47,115 - ERROR - Error: name 'rows' is not defined
+2025-07-26 12:46:47,115 - INFO - Database connection terminated.
+2025-07-26 12:52:03,715 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 12:52:03,755 - INFO - Connection successful.
+2025-07-26 12:52:03,755 - INFO - Cursor created. Executing query...
+2025-07-26 12:52:03,756 - INFO - Cursor closed.
+2025-07-26 12:52:03,757 - INFO - Database connection terminated.
+2025-07-26 12:54:56,321 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 12:54:56,363 - INFO - Connection successful.
+2025-07-26 12:54:56,363 - INFO - Cursor created. Executing query...
+2025-07-26 12:54:56,378 - INFO - Cursor closed.
+2025-07-26 12:54:56,379 - INFO - Database connection terminated.
+2025-07-26 13:29:29,410 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 13:29:29,454 - INFO - Connection successful.
+2025-07-26 13:29:29,454 - INFO - Cursor created. Executing query...
+2025-07-26 13:29:29,454 - ERROR - Error: NodeConfig.__init__() missing 1 required positional argument: 'scheme'
+2025-07-26 13:29:29,455 - INFO - Database connection terminated.
+2025-07-26 14:38:30,685 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 14:38:30,727 - INFO - Connection successful.
+2025-07-26 14:38:30,727 - INFO - Cursor created. Executing query...
+2025-07-26 14:38:30,728 - ERROR - Error: NodeConfig.__init__() missing 1 required positional argument: 'scheme'
+2025-07-26 14:38:30,728 - INFO - Database connection terminated.
+2025-07-26 14:44:57,514 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 14:44:57,560 - INFO - Connection successful.
+2025-07-26 14:44:57,560 - INFO - Cursor created. Executing query...
+2025-07-26 14:44:57,560 - ERROR - Error: NodeConfig.__init__() missing 1 required positional argument: 'scheme'
+2025-07-26 14:44:57,560 - INFO - Database connection terminated.
+2025-07-26 14:46:24,719 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 14:46:24,761 - INFO - Connection successful.
+2025-07-26 14:46:24,761 - INFO - Cursor created. Executing query...
+2025-07-26 14:46:24,762 - ERROR - Error: NodeConfig.__init__() missing 1 required positional argument: 'scheme'
+2025-07-26 14:46:24,762 - INFO - Database connection terminated.
+2025-07-26 14:52:47,459 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 14:52:47,516 - INFO - Connection successful.
+2025-07-26 14:52:47,516 - INFO - Cursor created. Executing query...
+2025-07-26 14:52:47,517 - ERROR - Error: NodeConfig.__init__() missing 1 required positional argument: 'scheme'
+2025-07-26 14:52:47,517 - INFO - Database connection terminated.
+2025-07-26 14:54:53,377 - INFO - Connecting to the PostgreSQL database...
+2025-07-26 14:54:53,425 - INFO - Connection successful.
+2025-07-26 14:54:53,425 - INFO - Cursor created. Executing query...
+2025-07-26 14:54:53,540 - INFO - Row data: {"id": 2401, "name": "PQ SOP", "marks": 2.0, "qualified": true}
+2025-07-26 14:54:53,540 - INFO - Row data: {"id": 16301, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": 4.0, "qualified": false}
+2025-07-26 14:54:53,541 - INFO - Row data: {"id": 16302, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": null, "qualified": null}
+2025-07-26 14:54:53,541 - INFO - Row data: {"id": 16303, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": 3.0, "qualified": false}
+2025-07-26 14:54:53,541 - INFO - Row data: {"id": 16304, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": null, "qualified": null}
+2025-07-26 14:54:53,542 - INFO - Row data: {"id": 25168, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,542 - INFO - Row data: {"id": 25169, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,542 - INFO - Row data: {"id": 16305, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": 2.0, "qualified": false}
+2025-07-26 14:54:53,542 - INFO - Row data: {"id": 16306, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": 4.0, "qualified": false}
+2025-07-26 14:54:53,542 - INFO - Row data: {"id": 16307, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": 4.0, "qualified": false}
+2025-07-26 14:54:53,542 - INFO - Row data: {"id": 18351, "name": "sop1", "marks": 0.0, "qualified": false}
+2025-07-26 14:54:53,543 - INFO - Row data: {"id": 18352, "name": "sop1", "marks": 0.0, "qualified": false}
+2025-07-26 14:54:53,543 - INFO - Row data: {"id": 18353, "name": "sop1", "marks": null, "qualified": null}
+2025-07-26 14:54:53,543 - INFO - Row data: {"id": 25172, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,543 - INFO - Row data: {"id": 25173, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,543 - INFO - Row data: {"id": 25851, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,544 - INFO - Row data: {"id": 25852, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,544 - INFO - Row data: {"id": 25853, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,544 - INFO - Row data: {"id": 25854, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,544 - INFO - Row data: {"id": 25855, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,544 - INFO - Row data: {"id": 18751, "name": "Material", "marks": 0.0, "qualified": false}
+2025-07-26 14:54:53,544 - INFO - Row data: {"id": 19301, "name": "Material", "marks": 0.0, "qualified": false}
+2025-07-26 14:54:53,545 - INFO - Row data: {"id": 19302, "name": "Material", "marks": 1.0, "qualified": true}
+2025-07-26 14:54:53,545 - INFO - Row data: {"id": 19303, "name": "Material", "marks": 0.0, "qualified": false}
+2025-07-26 14:54:53,545 - INFO - Row data: {"id": 19304, "name": "Material", "marks": 1.0, "qualified": true}
+2025-07-26 14:54:53,545 - INFO - Row data: {"id": 19305, "name": "Material", "marks": 0.0, "qualified": false}
+2025-07-26 14:54:53,545 - INFO - Row data: {"id": 19306, "name": "Material", "marks": 1.0, "qualified": true}
+2025-07-26 14:54:53,546 - INFO - Row data: {"id": 19307, "name": "9000", "marks": null, "qualified": false}
+2025-07-26 14:54:53,546 - INFO - Row data: {"id": 19308, "name": "9001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,546 - INFO - Row data: {"id": 19309, "name": "Analytical equipment/Instrument Qualification and life Cycle Management", "marks": 3.0, "qualified": false}
+2025-07-26 14:54:53,546 - INFO - Row data: {"id": 25856, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,547 - INFO - Row data: {"id": 25857, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,547 - INFO - Row data: {"id": 25858, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,547 - INFO - Row data: {"id": 25859, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,547 - INFO - Row data: {"id": 25860, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,547 - INFO - Row data: {"id": 25866, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 14:54:53,548 - INFO - Row data: {"id": 25867, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 14:54:53,549 - INFO - Row data: {"id": 25868, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 14:54:53,549 - INFO - Row data: {"id": 25869, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 14:54:53,550 - INFO - Row data: {"id": 25870, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 14:54:53,550 - INFO - Row data: {"id": 25871, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 14:54:53,550 - INFO - Row data: {"id": 25875, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 14:54:53,550 - INFO - Row data: {"id": 25876, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 14:54:53,550 - INFO - Row data: {"id": 25877, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 14:54:53,551 - INFO - Row data: {"id": 25878, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 14:54:53,551 - INFO - Row data: {"id": 25879, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 14:54:53,551 - INFO - Row data: {"id": 19310, "name": "Analytical equipment/Instrument Qualification and life Cycle Management", "marks": 4.0, "qualified": false}
+2025-07-26 14:54:53,551 - INFO - Row data: {"id": 19311, "name": "sop1", "marks": 1.0, "qualified": true}
+2025-07-26 14:54:53,552 - INFO - Row data: {"id": 20251, "name": "sop1", "marks": 1.0, "qualified": true}
+2025-07-26 14:54:53,552 - INFO - Row data: {"id": 20252, "name": "sop 001", "marks": 1.0, "qualified": true}
+2025-07-26 14:54:53,553 - INFO - Row data: {"id": 20253, "name": "Analytical equipment/Instrument Qualification and life Cycle Management", "marks": 2.0, "qualified": false}
+2025-07-26 14:54:53,553 - INFO - Row data: {"id": 25174, "name": "Handling of Sampling/Dispensing Area", "marks": 1.0, "qualified": false}
+2025-07-26 14:54:53,553 - INFO - Row data: {"id": 25861, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,553 - INFO - Row data: {"id": 25862, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,554 - INFO - Row data: {"id": 25863, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,554 - INFO - Row data: {"id": 25864, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,554 - INFO - Row data: {"id": 25865, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,554 - INFO - Row data: {"id": 25872, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 14:54:53,555 - INFO - Row data: {"id": 25873, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 14:54:53,555 - INFO - Row data: {"id": 25874, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 14:54:53,555 - INFO - Row data: {"id": 20254, "name": "Analytical equipment/Instrument Qualification and life Cycle Management", "marks": 5.0, "qualified": true}
+2025-07-26 14:54:53,555 - INFO - Row data: {"id": 23801, "name": "sop1", "marks": 1.0, "qualified": true}
+2025-07-26 14:54:53,555 - INFO - Row data: {"id": 23802, "name": "sop-a", "marks": 1.0, "qualified": true}
+2025-07-26 14:54:53,555 - INFO - Row data: {"id": 24751, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,556 - INFO - Row data: {"id": 24752, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,556 - INFO - Row data: {"id": 24753, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,556 - INFO - Row data: {"id": 24754, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,557 - INFO - Row data: {"id": 24755, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,557 - INFO - Row data: {"id": 24756, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,557 - INFO - Row data: {"id": 24757, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,557 - INFO - Row data: {"id": 24758, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,558 - INFO - Row data: {"id": 24759, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,558 - INFO - Row data: {"id": 24760, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,558 - INFO - Row data: {"id": 24761, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,559 - INFO - Row data: {"id": 24762, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,559 - INFO - Row data: {"id": 24763, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,559 - INFO - Row data: {"id": 24764, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,559 - INFO - Row data: {"id": 24765, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,560 - INFO - Row data: {"id": 24766, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,560 - INFO - Row data: {"id": 24767, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,561 - INFO - Row data: {"id": 24768, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,561 - INFO - Row data: {"id": 24769, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,561 - INFO - Row data: {"id": 24770, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,561 - INFO - Row data: {"id": 24771, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,562 - INFO - Row data: {"id": 24772, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,562 - INFO - Row data: {"id": 25151, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,562 - INFO - Row data: {"id": 25152, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,562 - INFO - Row data: {"id": 25153, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,562 - INFO - Row data: {"id": 25154, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,563 - INFO - Row data: {"id": 25155, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,563 - INFO - Row data: {"id": 25156, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,563 - INFO - Row data: {"id": 25157, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,563 - INFO - Row data: {"id": 25158, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,564 - INFO - Row data: {"id": 25159, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,564 - INFO - Row data: {"id": 25160, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,564 - INFO - Row data: {"id": 25161, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,565 - INFO - Row data: {"id": 25162, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,565 - INFO - Row data: {"id": 25163, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,565 - INFO - Row data: {"id": 25164, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,565 - INFO - Row data: {"id": 25165, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,565 - INFO - Row data: {"id": 25166, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 14:54:53,566 - INFO - Row data: {"id": 25167, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 14:54:53,566 - INFO - Row data: {"id": 25880, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 14:54:53,566 - INFO - Cursor closed.
+2025-07-26 14:54:53,567 - INFO - Database connection terminated.
+2025-07-26 15:07:09,956 - INFO - Connecting to PostgreSQL...
+2025-07-26 15:07:10,018 - ERROR - Error occurred: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "elastic"
+
+2025-07-26 15:08:04,575 - INFO - Connecting to PostgreSQL...
+2025-07-26 15:08:04,632 - INFO - Connected to PostgreSQL.
+2025-07-26 15:08:04,732 - INFO - HEAD http://localhost:9200/exam_data [status:404 duration:0.031s]
+2025-07-26 15:08:06,575 - INFO - PUT http://localhost:9200/exam_data [status:200 duration:1.843s]
+2025-07-26 15:08:06,577 - INFO - Indexing row: {"id": 2401, "name": "PQ SOP", "marks": 2.0, "qualified": true}
+2025-07-26 15:08:06,922 - INFO - PUT http://localhost:9200/exam_data/_doc/2401 [status:201 duration:0.345s]
+2025-07-26 15:08:06,922 - INFO - Indexing row: {"id": 16301, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": 4.0, "qualified": false}
+2025-07-26 15:08:06,947 - INFO - PUT http://localhost:9200/exam_data/_doc/16301 [status:201 duration:0.024s]
+2025-07-26 15:08:06,949 - INFO - Indexing row: {"id": 16302, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": null, "qualified": null}
+2025-07-26 15:08:06,981 - INFO - PUT http://localhost:9200/exam_data/_doc/16302 [status:201 duration:0.032s]
+2025-07-26 15:08:06,982 - INFO - Indexing row: {"id": 16303, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": 3.0, "qualified": false}
+2025-07-26 15:08:07,001 - INFO - PUT http://localhost:9200/exam_data/_doc/16303 [status:201 duration:0.018s]
+2025-07-26 15:08:07,002 - INFO - Indexing row: {"id": 16304, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": null, "qualified": null}
+2025-07-26 15:08:07,016 - INFO - PUT http://localhost:9200/exam_data/_doc/16304 [status:201 duration:0.014s]
+2025-07-26 15:08:07,017 - INFO - Indexing row: {"id": 25168, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,031 - INFO - PUT http://localhost:9200/exam_data/_doc/25168 [status:201 duration:0.014s]
+2025-07-26 15:08:07,032 - INFO - Indexing row: {"id": 25169, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:07,048 - INFO - PUT http://localhost:9200/exam_data/_doc/25169 [status:201 duration:0.015s]
+2025-07-26 15:08:07,049 - INFO - Indexing row: {"id": 16305, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": 2.0, "qualified": false}
+2025-07-26 15:08:07,068 - INFO - PUT http://localhost:9200/exam_data/_doc/16305 [status:201 duration:0.018s]
+2025-07-26 15:08:07,068 - INFO - Indexing row: {"id": 16306, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": 4.0, "qualified": false}
+2025-07-26 15:08:07,087 - INFO - PUT http://localhost:9200/exam_data/_doc/16306 [status:201 duration:0.018s]
+2025-07-26 15:08:07,087 - INFO - Indexing row: {"id": 16307, "name": "Operation  of  Telescopic Remote Swabbing Tool", "marks": 4.0, "qualified": false}
+2025-07-26 15:08:07,103 - INFO - PUT http://localhost:9200/exam_data/_doc/16307 [status:201 duration:0.015s]
+2025-07-26 15:08:07,103 - INFO - Indexing row: {"id": 18351, "name": "sop1", "marks": 0.0, "qualified": false}
+2025-07-26 15:08:07,120 - INFO - PUT http://localhost:9200/exam_data/_doc/18351 [status:201 duration:0.016s]
+2025-07-26 15:08:07,120 - INFO - Indexing row: {"id": 18352, "name": "sop1", "marks": 0.0, "qualified": false}
+2025-07-26 15:08:07,137 - INFO - PUT http://localhost:9200/exam_data/_doc/18352 [status:201 duration:0.016s]
+2025-07-26 15:08:07,138 - INFO - Indexing row: {"id": 18353, "name": "sop1", "marks": null, "qualified": null}
+2025-07-26 15:08:07,153 - INFO - PUT http://localhost:9200/exam_data/_doc/18353 [status:201 duration:0.015s]
+2025-07-26 15:08:07,154 - INFO - Indexing row: {"id": 25172, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,177 - INFO - PUT http://localhost:9200/exam_data/_doc/25172 [status:201 duration:0.022s]
+2025-07-26 15:08:07,177 - INFO - Indexing row: {"id": 25173, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,195 - INFO - PUT http://localhost:9200/exam_data/_doc/25173 [status:201 duration:0.018s]
+2025-07-26 15:08:07,195 - INFO - Indexing row: {"id": 25851, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,212 - INFO - PUT http://localhost:9200/exam_data/_doc/25851 [status:201 duration:0.016s]
+2025-07-26 15:08:07,212 - INFO - Indexing row: {"id": 25852, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:07,228 - INFO - PUT http://localhost:9200/exam_data/_doc/25852 [status:201 duration:0.016s]
+2025-07-26 15:08:07,229 - INFO - Indexing row: {"id": 25853, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,246 - INFO - PUT http://localhost:9200/exam_data/_doc/25853 [status:201 duration:0.017s]
+2025-07-26 15:08:07,247 - INFO - Indexing row: {"id": 25854, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:07,275 - INFO - PUT http://localhost:9200/exam_data/_doc/25854 [status:201 duration:0.028s]
+2025-07-26 15:08:07,275 - INFO - Indexing row: {"id": 25855, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,289 - INFO - PUT http://localhost:9200/exam_data/_doc/25855 [status:201 duration:0.013s]
+2025-07-26 15:08:07,290 - INFO - Indexing row: {"id": 18751, "name": "Material", "marks": 0.0, "qualified": false}
+2025-07-26 15:08:07,307 - INFO - PUT http://localhost:9200/exam_data/_doc/18751 [status:201 duration:0.017s]
+2025-07-26 15:08:07,307 - INFO - Indexing row: {"id": 19301, "name": "Material", "marks": 0.0, "qualified": false}
+2025-07-26 15:08:07,324 - INFO - PUT http://localhost:9200/exam_data/_doc/19301 [status:201 duration:0.016s]
+2025-07-26 15:08:07,324 - INFO - Indexing row: {"id": 19302, "name": "Material", "marks": 1.0, "qualified": true}
+2025-07-26 15:08:07,340 - INFO - PUT http://localhost:9200/exam_data/_doc/19302 [status:201 duration:0.016s]
+2025-07-26 15:08:07,341 - INFO - Indexing row: {"id": 19303, "name": "Material", "marks": 0.0, "qualified": false}
+2025-07-26 15:08:07,359 - INFO - PUT http://localhost:9200/exam_data/_doc/19303 [status:201 duration:0.018s]
+2025-07-26 15:08:07,359 - INFO - Indexing row: {"id": 19304, "name": "Material", "marks": 1.0, "qualified": true}
+2025-07-26 15:08:07,375 - INFO - PUT http://localhost:9200/exam_data/_doc/19304 [status:201 duration:0.015s]
+2025-07-26 15:08:07,376 - INFO - Indexing row: {"id": 19305, "name": "Material", "marks": 0.0, "qualified": false}
+2025-07-26 15:08:07,391 - INFO - PUT http://localhost:9200/exam_data/_doc/19305 [status:201 duration:0.015s]
+2025-07-26 15:08:07,392 - INFO - Indexing row: {"id": 19306, "name": "Material", "marks": 1.0, "qualified": true}
+2025-07-26 15:08:07,405 - INFO - PUT http://localhost:9200/exam_data/_doc/19306 [status:201 duration:0.013s]
+2025-07-26 15:08:07,406 - INFO - Indexing row: {"id": 19307, "name": "9000", "marks": null, "qualified": false}
+2025-07-26 15:08:07,420 - INFO - PUT http://localhost:9200/exam_data/_doc/19307 [status:201 duration:0.014s]
+2025-07-26 15:08:07,421 - INFO - Indexing row: {"id": 19308, "name": "9001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,436 - INFO - PUT http://localhost:9200/exam_data/_doc/19308 [status:201 duration:0.015s]
+2025-07-26 15:08:07,437 - INFO - Indexing row: {"id": 19309, "name": "Analytical equipment/Instrument Qualification and life Cycle Management", "marks": 3.0, "qualified": false}
+2025-07-26 15:08:07,451 - INFO - PUT http://localhost:9200/exam_data/_doc/19309 [status:201 duration:0.014s]
+2025-07-26 15:08:07,451 - INFO - Indexing row: {"id": 25856, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:07,468 - INFO - PUT http://localhost:9200/exam_data/_doc/25856 [status:201 duration:0.016s]
+2025-07-26 15:08:07,469 - INFO - Indexing row: {"id": 25857, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:07,484 - INFO - PUT http://localhost:9200/exam_data/_doc/25857 [status:201 duration:0.015s]
+2025-07-26 15:08:07,485 - INFO - Indexing row: {"id": 25858, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:07,497 - INFO - PUT http://localhost:9200/exam_data/_doc/25858 [status:201 duration:0.012s]
+2025-07-26 15:08:07,498 - INFO - Indexing row: {"id": 25859, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:07,512 - INFO - PUT http://localhost:9200/exam_data/_doc/25859 [status:201 duration:0.013s]
+2025-07-26 15:08:07,512 - INFO - Indexing row: {"id": 25860, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:07,527 - INFO - PUT http://localhost:9200/exam_data/_doc/25860 [status:201 duration:0.014s]
+2025-07-26 15:08:07,527 - INFO - Indexing row: {"id": 25866, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 15:08:07,541 - INFO - PUT http://localhost:9200/exam_data/_doc/25866 [status:201 duration:0.013s]
+2025-07-26 15:08:07,542 - INFO - Indexing row: {"id": 25867, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 15:08:07,557 - INFO - PUT http://localhost:9200/exam_data/_doc/25867 [status:201 duration:0.015s]
+2025-07-26 15:08:07,557 - INFO - Indexing row: {"id": 25868, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 15:08:07,571 - INFO - PUT http://localhost:9200/exam_data/_doc/25868 [status:201 duration:0.013s]
+2025-07-26 15:08:07,571 - INFO - Indexing row: {"id": 25869, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 15:08:07,584 - INFO - PUT http://localhost:9200/exam_data/_doc/25869 [status:201 duration:0.013s]
+2025-07-26 15:08:07,585 - INFO - Indexing row: {"id": 25870, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 15:08:07,600 - INFO - PUT http://localhost:9200/exam_data/_doc/25870 [status:201 duration:0.015s]
+2025-07-26 15:08:07,601 - INFO - Indexing row: {"id": 25871, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 15:08:07,619 - INFO - PUT http://localhost:9200/exam_data/_doc/25871 [status:201 duration:0.018s]
+2025-07-26 15:08:07,620 - INFO - Indexing row: {"id": 25875, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 15:08:07,633 - INFO - PUT http://localhost:9200/exam_data/_doc/25875 [status:201 duration:0.013s]
+2025-07-26 15:08:07,634 - INFO - Indexing row: {"id": 25876, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 15:08:07,650 - INFO - PUT http://localhost:9200/exam_data/_doc/25876 [status:201 duration:0.016s]
+2025-07-26 15:08:07,651 - INFO - Indexing row: {"id": 25877, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 15:08:07,667 - INFO - PUT http://localhost:9200/exam_data/_doc/25877 [status:201 duration:0.016s]
+2025-07-26 15:08:07,668 - INFO - Indexing row: {"id": 25878, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 15:08:07,682 - INFO - PUT http://localhost:9200/exam_data/_doc/25878 [status:201 duration:0.014s]
+2025-07-26 15:08:07,683 - INFO - Indexing row: {"id": 25879, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 15:08:07,700 - INFO - PUT http://localhost:9200/exam_data/_doc/25879 [status:201 duration:0.015s]
+2025-07-26 15:08:07,700 - INFO - Indexing row: {"id": 19310, "name": "Analytical equipment/Instrument Qualification and life Cycle Management", "marks": 4.0, "qualified": false}
+2025-07-26 15:08:07,718 - INFO - PUT http://localhost:9200/exam_data/_doc/19310 [status:201 duration:0.017s]
+2025-07-26 15:08:07,718 - INFO - Indexing row: {"id": 19311, "name": "sop1", "marks": 1.0, "qualified": true}
+2025-07-26 15:08:07,733 - INFO - PUT http://localhost:9200/exam_data/_doc/19311 [status:201 duration:0.015s]
+2025-07-26 15:08:07,734 - INFO - Indexing row: {"id": 20251, "name": "sop1", "marks": 1.0, "qualified": true}
+2025-07-26 15:08:07,746 - INFO - PUT http://localhost:9200/exam_data/_doc/20251 [status:201 duration:0.012s]
+2025-07-26 15:08:07,746 - INFO - Indexing row: {"id": 20252, "name": "sop 001", "marks": 1.0, "qualified": true}
+2025-07-26 15:08:07,765 - INFO - PUT http://localhost:9200/exam_data/_doc/20252 [status:201 duration:0.018s]
+2025-07-26 15:08:07,766 - INFO - Indexing row: {"id": 20253, "name": "Analytical equipment/Instrument Qualification and life Cycle Management", "marks": 2.0, "qualified": false}
+2025-07-26 15:08:07,781 - INFO - PUT http://localhost:9200/exam_data/_doc/20253 [status:201 duration:0.014s]
+2025-07-26 15:08:07,782 - INFO - Indexing row: {"id": 25174, "name": "Handling of Sampling/Dispensing Area", "marks": 1.0, "qualified": false}
+2025-07-26 15:08:07,796 - INFO - PUT http://localhost:9200/exam_data/_doc/25174 [status:201 duration:0.014s]
+2025-07-26 15:08:07,797 - INFO - Indexing row: {"id": 25861, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,812 - INFO - PUT http://localhost:9200/exam_data/_doc/25861 [status:201 duration:0.014s]
+2025-07-26 15:08:07,812 - INFO - Indexing row: {"id": 25862, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,827 - INFO - PUT http://localhost:9200/exam_data/_doc/25862 [status:201 duration:0.015s]
+2025-07-26 15:08:07,828 - INFO - Indexing row: {"id": 25863, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,844 - INFO - PUT http://localhost:9200/exam_data/_doc/25863 [status:201 duration:0.015s]
+2025-07-26 15:08:07,844 - INFO - Indexing row: {"id": 25864, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,861 - INFO - PUT http://localhost:9200/exam_data/_doc/25864 [status:201 duration:0.016s]
+2025-07-26 15:08:07,862 - INFO - Indexing row: {"id": 25865, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:07,880 - INFO - PUT http://localhost:9200/exam_data/_doc/25865 [status:201 duration:0.017s]
+2025-07-26 15:08:07,880 - INFO - Indexing row: {"id": 25872, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 15:08:07,897 - INFO - PUT http://localhost:9200/exam_data/_doc/25872 [status:201 duration:0.017s]
+2025-07-26 15:08:07,900 - INFO - Indexing row: {"id": 25873, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 15:08:07,913 - INFO - PUT http://localhost:9200/exam_data/_doc/25873 [status:201 duration:0.013s]
+2025-07-26 15:08:07,915 - INFO - Indexing row: {"id": 25874, "name": "quick training", "marks": null, "qualified": true}
+2025-07-26 15:08:07,930 - INFO - PUT http://localhost:9200/exam_data/_doc/25874 [status:201 duration:0.014s]
+2025-07-26 15:08:07,932 - INFO - Indexing row: {"id": 20254, "name": "Analytical equipment/Instrument Qualification and life Cycle Management", "marks": 5.0, "qualified": true}
+2025-07-26 15:08:07,950 - INFO - PUT http://localhost:9200/exam_data/_doc/20254 [status:201 duration:0.017s]
+2025-07-26 15:08:07,951 - INFO - Indexing row: {"id": 23801, "name": "sop1", "marks": 1.0, "qualified": true}
+2025-07-26 15:08:07,970 - INFO - PUT http://localhost:9200/exam_data/_doc/23801 [status:201 duration:0.018s]
+2025-07-26 15:08:07,970 - INFO - Indexing row: {"id": 23802, "name": "sop-a", "marks": 1.0, "qualified": true}
+2025-07-26 15:08:07,988 - INFO - PUT http://localhost:9200/exam_data/_doc/23802 [status:201 duration:0.016s]
+2025-07-26 15:08:07,988 - INFO - Indexing row: {"id": 24751, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,006 - INFO - PUT http://localhost:9200/exam_data/_doc/24751 [status:201 duration:0.018s]
+2025-07-26 15:08:08,007 - INFO - Indexing row: {"id": 24752, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,025 - INFO - PUT http://localhost:9200/exam_data/_doc/24752 [status:201 duration:0.017s]
+2025-07-26 15:08:08,026 - INFO - Indexing row: {"id": 24753, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,042 - INFO - PUT http://localhost:9200/exam_data/_doc/24753 [status:201 duration:0.016s]
+2025-07-26 15:08:08,043 - INFO - Indexing row: {"id": 24754, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,061 - INFO - PUT http://localhost:9200/exam_data/_doc/24754 [status:201 duration:0.018s]
+2025-07-26 15:08:08,062 - INFO - Indexing row: {"id": 24755, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,079 - INFO - PUT http://localhost:9200/exam_data/_doc/24755 [status:201 duration:0.017s]
+2025-07-26 15:08:08,080 - INFO - Indexing row: {"id": 24756, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,098 - INFO - PUT http://localhost:9200/exam_data/_doc/24756 [status:201 duration:0.017s]
+2025-07-26 15:08:08,100 - INFO - Indexing row: {"id": 24757, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,116 - INFO - PUT http://localhost:9200/exam_data/_doc/24757 [status:201 duration:0.016s]
+2025-07-26 15:08:08,117 - INFO - Indexing row: {"id": 24758, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,134 - INFO - PUT http://localhost:9200/exam_data/_doc/24758 [status:201 duration:0.016s]
+2025-07-26 15:08:08,135 - INFO - Indexing row: {"id": 24759, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,153 - INFO - PUT http://localhost:9200/exam_data/_doc/24759 [status:201 duration:0.018s]
+2025-07-26 15:08:08,154 - INFO - Indexing row: {"id": 24760, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,170 - INFO - PUT http://localhost:9200/exam_data/_doc/24760 [status:201 duration:0.015s]
+2025-07-26 15:08:08,171 - INFO - Indexing row: {"id": 24761, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,190 - INFO - PUT http://localhost:9200/exam_data/_doc/24761 [status:201 duration:0.019s]
+2025-07-26 15:08:08,191 - INFO - Indexing row: {"id": 24762, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,210 - INFO - PUT http://localhost:9200/exam_data/_doc/24762 [status:201 duration:0.018s]
+2025-07-26 15:08:08,210 - INFO - Indexing row: {"id": 24763, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,228 - INFO - PUT http://localhost:9200/exam_data/_doc/24763 [status:201 duration:0.017s]
+2025-07-26 15:08:08,229 - INFO - Indexing row: {"id": 24764, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,245 - INFO - PUT http://localhost:9200/exam_data/_doc/24764 [status:201 duration:0.015s]
+2025-07-26 15:08:08,245 - INFO - Indexing row: {"id": 24765, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,263 - INFO - PUT http://localhost:9200/exam_data/_doc/24765 [status:201 duration:0.017s]
+2025-07-26 15:08:08,264 - INFO - Indexing row: {"id": 24766, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,281 - INFO - PUT http://localhost:9200/exam_data/_doc/24766 [status:201 duration:0.016s]
+2025-07-26 15:08:08,283 - INFO - Indexing row: {"id": 24767, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,300 - INFO - PUT http://localhost:9200/exam_data/_doc/24767 [status:201 duration:0.016s]
+2025-07-26 15:08:08,300 - INFO - Indexing row: {"id": 24768, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,317 - INFO - PUT http://localhost:9200/exam_data/_doc/24768 [status:201 duration:0.016s]
+2025-07-26 15:08:08,317 - INFO - Indexing row: {"id": 24769, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,334 - INFO - PUT http://localhost:9200/exam_data/_doc/24769 [status:201 duration:0.016s]
+2025-07-26 15:08:08,335 - INFO - Indexing row: {"id": 24770, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,351 - INFO - PUT http://localhost:9200/exam_data/_doc/24770 [status:201 duration:0.016s]
+2025-07-26 15:08:08,352 - INFO - Indexing row: {"id": 24771, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,369 - INFO - PUT http://localhost:9200/exam_data/_doc/24771 [status:201 duration:0.016s]
+2025-07-26 15:08:08,370 - INFO - Indexing row: {"id": 24772, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,386 - INFO - PUT http://localhost:9200/exam_data/_doc/24772 [status:201 duration:0.016s]
+2025-07-26 15:08:08,387 - INFO - Indexing row: {"id": 25151, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,402 - INFO - PUT http://localhost:9200/exam_data/_doc/25151 [status:201 duration:0.015s]
+2025-07-26 15:08:08,403 - INFO - Indexing row: {"id": 25152, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,420 - INFO - PUT http://localhost:9200/exam_data/_doc/25152 [status:201 duration:0.016s]
+2025-07-26 15:08:08,421 - INFO - Indexing row: {"id": 25153, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,435 - INFO - PUT http://localhost:9200/exam_data/_doc/25153 [status:201 duration:0.014s]
+2025-07-26 15:08:08,436 - INFO - Indexing row: {"id": 25154, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,452 - INFO - PUT http://localhost:9200/exam_data/_doc/25154 [status:201 duration:0.016s]
+2025-07-26 15:08:08,453 - INFO - Indexing row: {"id": 25155, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,469 - INFO - PUT http://localhost:9200/exam_data/_doc/25155 [status:201 duration:0.015s]
+2025-07-26 15:08:08,470 - INFO - Indexing row: {"id": 25156, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,486 - INFO - PUT http://localhost:9200/exam_data/_doc/25156 [status:201 duration:0.016s]
+2025-07-26 15:08:08,487 - INFO - Indexing row: {"id": 25157, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,503 - INFO - PUT http://localhost:9200/exam_data/_doc/25157 [status:201 duration:0.015s]
+2025-07-26 15:08:08,504 - INFO - Indexing row: {"id": 25158, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,526 - INFO - PUT http://localhost:9200/exam_data/_doc/25158 [status:201 duration:0.022s]
+2025-07-26 15:08:08,527 - INFO - Indexing row: {"id": 25159, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,545 - INFO - PUT http://localhost:9200/exam_data/_doc/25159 [status:201 duration:0.018s]
+2025-07-26 15:08:08,546 - INFO - Indexing row: {"id": 25160, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,566 - INFO - PUT http://localhost:9200/exam_data/_doc/25160 [status:201 duration:0.019s]
+2025-07-26 15:08:08,567 - INFO - Indexing row: {"id": 25161, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,584 - INFO - PUT http://localhost:9200/exam_data/_doc/25161 [status:201 duration:0.016s]
+2025-07-26 15:08:08,585 - INFO - Indexing row: {"id": 25162, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,602 - INFO - PUT http://localhost:9200/exam_data/_doc/25162 [status:201 duration:0.016s]
+2025-07-26 15:08:08,603 - INFO - Indexing row: {"id": 25163, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,619 - INFO - PUT http://localhost:9200/exam_data/_doc/25163 [status:201 duration:0.015s]
+2025-07-26 15:08:08,620 - INFO - Indexing row: {"id": 25164, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,636 - INFO - PUT http://localhost:9200/exam_data/_doc/25164 [status:201 duration:0.016s]
+2025-07-26 15:08:08,637 - INFO - Indexing row: {"id": 25165, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,652 - INFO - PUT http://localhost:9200/exam_data/_doc/25165 [status:201 duration:0.015s]
+2025-07-26 15:08:08,653 - INFO - Indexing row: {"id": 25166, "name": "manage training 0001", "marks": null, "qualified": true}
+2025-07-26 15:08:08,669 - INFO - PUT http://localhost:9200/exam_data/_doc/25166 [status:201 duration:0.015s]
+2025-07-26 15:08:08,669 - INFO - Indexing row: {"id": 25167, "name": "manage training 0001", "marks": null, "qualified": false}
+2025-07-26 15:08:08,686 - INFO - PUT http://localhost:9200/exam_data/_doc/25167 [status:201 duration:0.016s]
+2025-07-26 15:08:08,687 - INFO - Indexing row: {"id": 25880, "name": "quick training", "marks": null, "qualified": false}
+2025-07-26 15:08:08,704 - INFO - PUT http://localhost:9200/exam_data/_doc/25880 [status:201 duration:0.016s]
+2025-07-26 15:08:08,704 - INFO - Cursor closed.
+2025-07-26 15:08:08,705 - INFO - PostgreSQL connection closed.
